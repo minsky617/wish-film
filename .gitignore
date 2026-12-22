@@ -1,0 +1,17 @@
+node_modules/
+.next/
+.vercel/
+.env*
+!.env.example
+.wish-local/
+dist/
+out/
+coverage/
+next-env.d.ts
+*.tsbuildinfo
+*.log
+*.pem
+*.key
+*.sqlite*
+.DS_Store
+Thumbs.db

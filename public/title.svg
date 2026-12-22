@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 310">
+ <defs>
+  <g id="title" stroke-width="5.5" stroke-linejoin="round">
+   <g fill="#ff86b5">
+    <path d="M61 57Q56 34 83 36Q101 33 104 49L110 96 122 52Q128 35 147 41Q157 44 160 55L171 91 177 47Q180 30 202 34Q219 36 217 54L201 131Q197 154 170 151Q152 151 148 138L139 107 130 139Q126 154 104 154Q84 155 80 140Z"/>
+    <path transform="rotate(2 243 87)" d="M222 52Q221 33 241 33Q263 32 263 48L263 131Q263 150 243 150Q221 152 222 135Z"/>
+    <path d="M349 46C349 26 301 21 279 42C261 59 263 86 290 97C300 101 317 103 312 111C308 118 297 112 287 109C270 102 257 131 278 143C306 158 350 150 354 119C359 82 332 79 318 73Q301 68 309 62Q313 59 328 65Q345 72 349 46Z"/>
+    <path d="M355 48Q355 30 375 30Q396 30 396 44L397 72 422 70 422 45Q422 26 442 28Q460 29 461 43L464 125Q464 146 444 146Q424 148 423 130L423 105 398 106 398 134Q397 149 377 149Q357 150 357 134Z"/>
+   </g>
+   <g fill="#ffd350">
+    <path d="M80 176Q80 157 98 157L155 155Q170 155 171 171Q173 189 158 190L122 191 122 203 150 202Q166 201 166 217Q167 232 155 234L124 235 125 261Q125 277 106 277Q83 277 83 260Z"/>
+    <path d="M177 169Q177 152 197 153Q217 152 218 167L221 257Q221 273 201 274Q179 275 179 257Z"/>
+    <path d="M226 169Q226 152 246 152Q267 152 268 167L270 235 299 233Q317 233 317 251Q317 270 302 271L248 272Q230 272 229 257Z"/>
+    <path d="M316 249L321 169Q323 145 346 148Q359 147 368 163L385 197 401 162Q408 144 429 147Q447 149 448 167L457 248Q459 266 439 267Q420 270 418 252L416 217 402 246Q389 265 374 248L358 218 356 255Q355 272 333 269Q314 268 316 249Z"/>
+   </g>
+  </g>
+  <filter id="rough" x="-8%" y="-8%" width="116%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".13" numOctaves="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.7" xChannelSelector="R" yChannelSelector="G"/></filter>
+  <pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(36)"><circle cx="1" cy="1" r=".7" fill="#5b2336" opacity=".16"/></pattern>
+  <mask id="m"><use href="#title"/></mask>
+ </defs>
+ <g filter="url(#rough)" stroke="#211c1b" transform="rotate(-5 250 148) translate(-12 1)">
+  <use href="#title" transform="translate(4 7)" stroke-width="11"/>
+  <use href="#title" transform="translate(1 4)"/>
+  <use href="#title"/>
+  <path fill="url(#dots)" stroke="none" mask="url(#m)" d="M31 18H480V292H31Z"/>
+  <g fill="none" stroke="#fff8df" stroke-width="6.5" stroke-linecap="round">
+  <path d="M74 61Q69 46 84 47M77 73l1 3M189 52q0-9 10-8M234 64V50q0-6 10-6M282 63Q287 42 313 41M324 42l2 .4M367 62V49q0-8 10-8M434 50q-1-11 9-11M92 185Q89 168 101 168L125 167M137 167h3M190 184v-9q-2-12 10-11M239 184v-10q-1-11 10-11M334 180q-1-24 13-21M413 164q6-9 16-5"/>
+  </g>
+  <path d="M11 128C-6 111 13 94 26 112C31 90 58 99 49 119Q42 135 35 141Q21 137 11 128Z" transform="translate(14 3)" fill="#fc6e77" stroke-width="4"/>
+  <g transform="translate(454 163) rotate(14)" stroke-linejoin="round" stroke-width="4.5"><path d="M0-18L10 0 30 1 16 16 19 34 0 25-18 33-15 13-28 0-8-1Z" fill="#82bbec"/></g>
+ </g>
+</svg>

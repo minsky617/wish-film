@@ -1,0 +1,254 @@
+.site .notice,.site .privateInfo{padding:10px 13px;gap:10px;background:#fff2ed;color:#b02a28;border:1px solid #f7c9bc;border-radius:11px;align-items:center}
+.site .notice p,.site .notice b,.site .mailCodes .notice p,.site .privateInfo p,.site .makeRoom .countTip{font:500 .875rem/1.55 Paperlogy,"Noto Sans KR Variable",sans-serif;color:#b02a28;letter-spacing:-.015em;text-wrap:pretty;word-break:keep-all;margin:0}
+.site .notice b{font-weight:700}
+.site .notice>span{background:#ffded3;width:29px;height:29px;font-size:1rem}
+.site .privateInfo p{margin-top:3px;text-align:left}
+.site .makeRoom .countTip{font-size:.84rem}
+.site .teacherNotice p{text-align:justify;text-justify:inter-word}
+.site .storageNotice{max-width:max-content}
+@media(max-width:530px){.site .notice{padding:9px 11px;gap:9px}.site .notice p,.site .notice b{font-size:.84rem}}
+.boardWithTip{width:100%;min-width:0;display:grid;justify-items:center;gap:13px}
+.uploadTip.handwriting{color:#365677;font-size:1.34rem;line-height:1.24;display:flex;align-items:center;gap:.38em;text-align:center;word-break:keep-all}
+.uploadTip span{font:700 1.35rem Paperlogy;transform:rotate(18deg)}
+.finish .decorateAgain{margin-top:clamp(54px,7vh,85px);justify-content:center;gap:13px;align-items:center}
+.finish .decorateAgain button{font:600 1rem Paperlogy;display:flex;align-items:center;justify-content:center;gap:7px;min-height:44px;box-shadow:none;flex:1;white-space:nowrap;padding:8px 9px}
+.decorateAgain .showFilmBtn span{display:inline}
+.finish .portrait .revealHint{align-self:flex-start;flex-direction:column-reverse;gap:1px;margin-top:6%;transform:rotate(4deg)}
+.finish .portrait .revealHint svg{transform:scaleY(-1)}
+.finish .landscape{flex-direction:column-reverse;gap:7px}
+.finish .landscape .revealHint{align-self:flex-end;flex-direction:row;align-items:center;transform:rotate(3deg);margin:0 5% 0 0}
+.finish .landscape .revealHint svg{transform:scaleY(-1) rotate(8deg)}
+.finish .landscape .revealHint br{display:none}
+.edit .stickers{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.edit .stickers button{display:grid;place-items:center;min-height:52px;padding:3px;background:#fffdf7;border:1.5px solid #dfd5c5;border-radius:12px}
+.edit .stickers button:hover,.edit .stickers button[aria-pressed=true]{background:#ffe494;border-color:#47321e}
+.edit .stickers button img{width:100%;height:48px;object-fit:contain}
+@media(max-width:520px){.finish .decorateAgain{gap:8px;margin-top:51px}.finish .decorateAgain button{font-size:.87rem;padding-inline:4px;gap:4px}.finish .revealWrap.portrait{flex-direction:column-reverse}.finish .portrait .revealHint{margin:0 0 5px;align-self:flex-end;flex-direction:row;align-items:center}.finish .portrait .revealHint br{display:none}.finish .portrait .revealFilm{max-width:100%}.uploadTip.handwriting{font-size:1.16rem}.edit .stickers button img{height:38px}}
+.drawing{grid-template-rows:minmax(0,1fr);grid-template-columns:minmax(0,1fr)}
+.drawing .mini{min-height:0;min-width:0}
+
+.staffTabs{grid-template-columns:repeat(3,minmax(0,1fr))}
+.deskHead,.deskHead>div:last-child,.deskLine,.deskStrip,.deskHelp{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.deskHead h2{margin:3px 0 0}.deskHead h2 small{font:800 1.75rem var(--display);color:#636c84}
+.classGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(285px,100%),1fr));gap:20px;margin:30px 0 38px}
+.deskCard{padding:20px;border:1.8px solid var(--ink);border-radius:18px;display:flex;flex-direction:column;align-items:stretch;text-align:left;gap:7px;background:#fffefa;box-shadow:2px 3px var(--ink);font:500 .98rem/1.45 Paperlogy;overflow-wrap:anywhere}
+.deskCard:hover{transform:translateY(-3px);background:#fffbf1}
+.deskCard strong{font:800 1.54rem/1.25 Paperlogy;letter-spacing:-.035em}
+.deskCard .caption{font:700 .88rem Paperlogy;padding:6px 11px;border-radius:8px;min-width:auto}
+.deskCard .deskStrip{font-size:.9rem;margin-bottom:12px;color:#4c443b}
+.deskStrip b{font:700 1.07rem Paperlogy;letter-spacing:.03em}
+.deskCard .deskLine{border-top:1px dashed #cec6bb;padding-top:14px;margin-top:auto;font:600 .94rem Paperlogy}
+.deskCard>span:nth-last-child(2),.deskCard>strong:nth-last-child(2){margin-bottom:15px}
+.deskHelp p{font:500 .9rem/1.6 Paperlogy;color:#594c42}
+@media(max-width:590px){.deskHead>div:last-child{width:100%;gap:8px}.deskHead .btn{font-size:.87rem;flex:1;padding:9px 4px}.staffTabs button{padding-inline:4px;font-size:.9rem}.classGrid{gap:14px;margin:22px 0}.finish .decorateAgain button{max-width:210px}}
+
+
+.startSeparate{margin:12px auto 0;display:flex}
+
+/* Teacher access and classroom list */
+.gate p,.deskEmpty p{word-break:keep-all;text-wrap:pretty}
+.gate .field{gap:6px}
+.passEntry{position:relative;display:flex;align-items:center}
+.passEntry input{padding-right:44px;letter-spacing:.045em}
+.passEntry input::placeholder{letter-spacing:0;font-size:1.06rem}
+.passEntry button{position:absolute;right:7px;padding:6px;color:#715541}
+.gate .notice p{text-align:left}
+.gateLinks{display:grid;gap:11px;margin-top:5px}
+.firstVisit{display:flex;gap:13px;align-items:center;font:600 .9rem/1.4 var(--cute);color:#76523e}
+.firstVisit:before,.firstVisit:after{content:'';flex:1;border-top:1px dashed #c6b9aa}
+.gateLinks .textLink{margin-top:4px}
+.gate .textLink,.deskHelp .simple{font-size:.91rem;color:#5c5147}
+.issuedNumber{background:#e8f5fd;border-radius:14px;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:16px 6px}
+.issuedNumber div{display:grid;justify-items:center;line-height:1.4;gap:5px}
+.issuedNumber div+div{border-left:1px dashed #8497a3}
+.issuedNumber small{color:#554b43;font:500 .91rem Paperlogy}
+.issuedNumber b{font:700 1.3rem Paperlogy;letter-spacing:.07em;overflow-wrap:anywhere}
+.gate .numberCopy{margin-top:-9px;color:#395b7d;font:600 1rem Paperlogy}
+.deskHead>div:last-child{gap:14px}
+.deskEmpty{padding:clamp(36px,7vh,80px) 16px;display:grid;place-items:center;text-align:center;gap:12px;background:#fffcf6;border-radius:22px;border:1.5px dashed #cfc1ae;margin-top:24px}
+.deskEmpty img{width:68px;transform:rotate(-8deg);margin-bottom:4px}
+.deskEmpty h3{font:700 1.45rem Paperlogy}
+.deskEmpty p{color:#605347}
+.myDesk .classGrid{gap:20px;grid-template-columns:repeat(auto-fill,minmax(min(310px,100%),1fr))}
+.myDesk .deskCard{gap:8px;padding:21px;box-shadow:2px 3px #3f3025}
+.myDesk .deskCard:hover{transform:none;background:#fffefa}
+.deskCard .deskStrip{margin-bottom:9px}
+.numberBand{display:flex;align-items:center;justify-content:space-between;gap:8px;border-radius:10px;background:#e4f1fb;font-weight:600;padding:10px 13px;margin-top:auto}
+.numberBand b{font:800 1.35rem var(--display);letter-spacing:.11em}
+.myDesk .deskLine{margin:5px 0;border:0;padding:0 4px;font-size:.92rem}
+.roomButtons{display:flex;gap:9px;margin-top:3px}
+.roomButtons .btn.small{flex:1 1 auto;gap:5px;font:600 .95rem Paperlogy;white-space:nowrap;padding:8px 5px;min-height:42px}
+@media(max-width:600px){
+ .deskHead>div:last-child{gap:8px}.deskHead .lessonLink{white-space:nowrap;font-size:.89rem}.deskHead .lessonLink small{display:none}
+ .myDesk .deskCard{padding:16px}.roomButtons .btn.small{font-size:.86rem}
+ .teach:has(.myDesk) .toolbar .middle{display:none}
+}
+/* Moveable stickers use the same intrinsic geometry as the exported film. */
+.stickerBoard{position:relative;isolation:isolate;container-type:inline-size;margin:auto;box-shadow:2px 6px 15px #46271324;max-width:100%;flex:none}
+.stickerBoard .film{width:100%;height:100%;max-height:none;position:absolute;inset:0;border:none;box-shadow:none}
+.stickerBoard.placing{outline:2px dashed #41648c;outline-offset:4px;cursor:crosshair}
+.stickerBoard.placing .placed{pointer-events:none}
+.stickerBoard .placed{position:absolute;display:flex;align-items:center;justify-content:center;box-shadow:none;border:0;margin:0;padding:0;background:transparent;cursor:grab;user-select:none;touch-action:none;-webkit-touch-callout:none;line-height:1}
+.placed img{display:block;pointer-events:none;width:100%;height:100%}
+.stickerBoard .placed[aria-pressed=true]{outline:2px dashed #176bb5;outline-offset:1px;border-radius:8px}
+.stickerBoard .placed:active{cursor:grabbing;z-index:2}
+.stickerTray .trayHead{display:flex;justify-content:space-between;align-items:center;margin-bottom:7px}
+.stickerTray .trayHead .stickerTitle{margin:0}
+.stickerTitle small{font-size:.9rem;color:#736553;margin-left:4px}
+.trayHead .simple{font-size:.91rem}
+.edit .stickers button{min-height:44px;padding:2px}
+.edit .stickers button img{height:clamp(38px,5.4vh,50px)}
+.edit .stickers button[aria-pressed=true]{box-shadow:0 0 0 1.5px var(--ink)}
+@media(min-width:761px){.edit .stickerBoard{position:sticky;top:8svh;align-self:start;margin:clamp(0px,6vh,80px) auto 0}}
+@media(max-width:760px){.edit .stickerBoard{order:-1;max-height:50svh;height:auto;max-width:100%;flex-basis:auto;width:min(100%,var(--small-film))!important}}
+/* Keep the photo and its caption together, independent of the handwritten note. */
+.finish.page .revealWrap{display:flex;flex-direction:column-reverse;align-items:center;justify-content:center;gap:5px;min-width:0}
+.finish.page .revealWrap .revealHint{position:relative;align-self:center;align-items:center;justify-content:center;max-width:100%;width:max-content;margin:0;padding-bottom:26px;gap:0;font-size:1.14rem;transform:none;line-height:1.28}
+.finish.page .revealHint span{margin:0;text-wrap:balance;word-break:keep-all}
+.finish.page .revealWrap .revealHint svg{position:absolute;width:36px;height:32px;bottom:-4px;left:30%;transform:none;z-index:2}
+.finish.page .revealFilm{flex:none}
+@media(min-width:931px){
+ .finish.page{justify-content:center;grid-template-columns:minmax(0,min(48%,var(--preview-width))) minmax(345px,410px);gap:clamp(42px,4.5vw,64px)}
+ .finish.page.finalFrame2{grid-template-columns:minmax(0,min(32%,var(--preview-width))) minmax(345px,410px)}
+ .finish.page.finalFrame1,.finish.page.finalFrame3{grid-template-columns:minmax(0,575px) minmax(345px,401px);gap:clamp(30px,3.2vw,52px)}
+ .finish.page .finishSide{padding-top:32px}
+ .finish.page.finalFrame2 .revealHint{max-width:min(280px,85vw)}
+}
+@media(max-width:930px){
+ .finish.page{display:flex;align-items:center;gap:29px}
+ .finish.page .revealWrap .revealHint{font-size:1.1rem}
+}
+.dialogContent .sampleDream{max-width:100%;white-space:pre-line;line-height:1.55;text-wrap:balance;word-break:keep-all}
+
+.site .notice.codeNotice{display:grid;gap:7px;padding:13px 15px}
+.site .codeNotice p{display:grid;grid-template-columns:5.3rem minmax(0,1fr);gap:9px;text-align:left}
+.site .codeNotice b{display:flex;align-items:center;align-self:start;gap:6px;white-space:nowrap}
+.site .codeNotice p:last-child{border-top:1px dashed #ebbcaf;padding-top:7px}
+@media(max-width:530px){
+ .site .notice.codeNotice{padding:11px}
+ .site .codeNotice p{grid-template-columns:4.8rem minmax(0,1fr);gap:6px;text-wrap:balance}
+ .site .codeNotice b{gap:4px}
+}
+
+/* Keep class controls apart from the exit action. */
+.managerBar .middle{margin-inline:auto}
+.myDesk .deskHelp{border-top:1px dashed #cdbca8;margin-top:23px;padding-top:19px}
+.myDesk .deskExit{margin-left:auto;min-width:120px;display:inline-flex;gap:8px}
+.shooting .howPhotos{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-top:15px}
+.shooting .howPhotos .methodLink{margin:0;display:inline-flex;min-height:40px;align-items:center;white-space:nowrap}
+.shooting .shootActions{grid-template-columns:1.1fr 1fr;gap:12px}
+.shooting .shootActions .btn{display:flex;background:#fffdf7;gap:6px;font-size:1rem}
+.shooting .shootActions .btn:last-child{background:var(--blue)}
+.shooting .photoBoard.f0{max-width:min(33svh,365px)}
+.shooting .photoBoard.f2{max-width:min(20svh,232px)}
+.shooting .boardWithTip{min-width:0;width:100%}
+.shootAdvance{display:flex;align-items:center;justify-content:center;margin-top:7px;gap:14px;width:100%}
+.shootAdvance .btn.small{font-size:1rem;min-width:110px;display:inline-flex;align-items:center;justify-content:center}
+.shootAdvance .btn.addPhoto{border-width:1.5px;box-shadow:1px 2px var(--ink);padding:7px 12px;font-size:.94rem;gap:6px;min-height:38px;border-radius:22px;background:#fffdf7}
+.addPhoto span{color:#795841;font:700 .9rem var(--display)}
+.shootAdvance .btn.primary:disabled{color:#675e54;border-color:#b6ada2;background:#ebe6df;box-shadow:none;opacity:1}
+.fourReady{display:flex;align-items:center;gap:5px;color:#356b4c;font:600 .96rem var(--cute)}
+.fourReady svg{stroke-width:3}
+.toolbar .showFilmBtn{white-space:nowrap;font-weight:700}
+.toolbar .showFilmBtn span{display:inline}
+.finishSide .submitBlock{margin-top:16px}
+.submitBlock .sendFilm{display:flex;width:100%;min-height:51px;font-size:1.12rem;gap:9px}
+.submitBlock p{margin-top:13px;line-height:1.5;font:500 .9rem/1.55 var(--cute);color:#895037;word-break:keep-all;text-align:center}
+.finish .decorateAgain{margin-top:clamp(34px,5vh,58px)}
+.finish .decorateAgain .btn{flex:1 1 0;min-width:0;max-width:none}
+.finish .decorateAgain .exitFilm{background:#fff5d2}
+.finish .eraseLocal{display:flex;gap:5px;align-items:center;justify-content:center;margin:20px auto 0;color:#796554;font:500 .86rem var(--cute)}
+.finishStatus{display:inline-flex;align-items:center;gap:6px;font-size:.95rem;color:#6d5542}
+@media(max-width:420px){
+ .finish .decorateAgain .btn{font-size:.88rem;padding-inline:2px;gap:4px}
+ .finishStatus{font-size:.84rem}
+}
+@media(max-width:355px){.finish .decorateAgain .btn svg:not(.spinner){display:none}}
+.downloads a.btn,.downloads .preparing{display:flex;align-items:center;justify-content:center;text-decoration:none;gap:7px;color:var(--ink);text-align:center;cursor:pointer}
+.downloads a.btn:focus-visible{outline:3px solid #406590;outline-offset:3px}
+.downloads .preparing{cursor:progress}
+.submittedActions .downloads,.submitted .downloads{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.submittedActions .downloads .btn,.submitted .downloads .btn{font-size:1rem;min-height:48px;background:var(--blue);padding:9px 5px}
+.submittedActions .downloads .btn:last-child,.submitted .downloads .btn:last-child{background:var(--mint)}
+.submittedActions>.btn{margin-top:7px;background:var(--yellow)}
+@media(max-width:880px){
+ .shooting .shootActions .btn{font-size:.95rem;padding-inline:3px;gap:4px}
+ .shooting .howPhotos{gap:6px}
+ .shooting .howPhotos .methodLink{font-size:.93rem;padding-inline:9px}
+}
+@media(max-width:760px){
+ .shooting .boardWithTip{max-width:510px}
+ .shooting .photoBoard.f0{max-width:min(40svh,88%)}
+ .shooting .photoBoard.f2{max-width:min(25svh,58%)}
+ .myDesk .deskHelp p{flex:1 1 190px}
+ .shooting .howPhotos .methodLink{font-size:1rem;padding-inline:12px}
+ .toolbar:has(.showFilmBtn) .middle{display:none}
+ .submitBlock .sendFilm{font-size:1rem}
+}
+@media(max-width:470px){
+ .shooting .howPhotos .methodLink{font-size:.88rem;padding-inline:9px;gap:5px}
+ .shooting .shootActions .btn{font-size:.9rem;letter-spacing:-.035em}
+ .submittedActions .downloads{gap:8px}
+ .submittedActions .downloads .btn{gap:4px;font-size:.92rem}
+ .myDesk .deskExit{min-width:104px}
+}
+@media(max-width:380px){
+ .downloads .btn svg:not(.spinner),.shooting .shootActions .btn svg,.shooting .howPhotos .methodLink svg{display:none}
+ .shootAdvance{gap:8px}
+ .shootAdvance .btn.small{min-width:91px}
+ .toolbar .showFilmBtn{gap:4px}
+}
+/* Show the shape of one photo, which may differ from the overall film. */
+.frameTip{display:flex;align-items:center;gap:14px;margin:14px 0 0;background:#fff2ce;border:1px solid #f3d490;border-radius:14px;padding:12px 15px}
+.frameTip h3{font-size:1.04rem;font-weight:700;color:#5f3623;line-height:1.35;word-break:keep-all}
+.frameTip h3 span{color:#ac7040}
+.frameTip p{font-size:.95rem;line-height:1.52;margin-top:4px;color:#5e4231;text-wrap:pretty}
+.tipPicture{width:50px;flex:none;display:grid;place-items:center}
+.tipPicture svg{transform:rotate(-6deg);border:1.75px solid #493324;border-radius:5px;box-shadow:1.5px 2px 0 #493324}
+.shootPanel p strong{font-weight:700;color:#2e5677}
+.switchHead{display:flex;align-items:center;justify-content:space-between;gap:9px;margin-bottom:9px}
+.edit .switchHead{margin:0}
+.shooting .frameSwitch{margin-bottom:5px}
+.shotTabs button:disabled{opacity:.26;cursor:not-allowed}
+.switchHead h3{font-size:1.08rem}
+.switchHead button{font-size:.9rem;font-weight:600;gap:5px;background:#e2f2fd;color:#294b67;border:1px solid #aacbe0;border-radius:20px;padding:7px 12px}
+.switchHead button:hover:not(:disabled){background:#c4e6fc}
+.frameChoices,.shotTabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+.frameChoices button{border-radius:12px;background:#fffefa;min-height:51px;border:1.5px solid #d6cbbf;display:flex;gap:6px;font-size:.95rem;font-weight:600}
+.frameChoices button:is([aria-pressed=true],:hover){border-color:var(--ink);background:#fff0a9;box-shadow:1.5px 2px 0 var(--ink)}
+.frameChoices button:hover[aria-pressed=false]{background:#fff8da;box-shadow:none}
+.shapeIcon{display:grid;grid-template-columns:1fr 1fr;gap:1px;flex:none;width:16px;height:24px}
+.shapeIcon.shape1{width:25px;height:16px}
+.shapeIcon.shape2{width:9px;height:26px;grid-template-columns:1fr}
+.shapeIcon.shape3{width:27px;height:9px;grid-template-columns:repeat(4,1fr)}
+.shapeIcon i{background:#624535;border-radius:1px}
+.adjustShots{margin-top:16px;gap:13px}
+.shotTabs button{min-height:38px;border-radius:10px;border:1.5px solid transparent;font:800 1.1rem var(--display)}
+.shotTabs button[aria-pressed=true]{border-color:var(--ink);box-shadow:1.5px 2px var(--ink)}
+.shotTabs button[aria-pressed=false]{opacity:.56}
+.adjustShots strong{text-align:center}
+.adjustShots .row{display:grid;grid-template-columns:1fr 1.6fr;gap:14px;margin-top:3px}
+.adjustShots .crop canvas{max-height:34svh;display:block;margin:auto;border-radius:5px}
+@media(max-width:940px){
+ .frameChoices button{flex-direction:column;font-size:.86rem;gap:5px;min-height:66px}
+ .shapeIcon{margin-block:auto}.frameChoices button{padding:7px 0}
+}
+@media(max-width:540px){
+ .frameTip{gap:10px;padding:11px}
+ .tipPicture{width:38px;transform:scale(.8)}
+ .frameTip h3{font-size:.95rem}
+ .frameTip p{font-size:.9rem}
+ .switchHead button{font-size:.85rem;padding:7px 10px}
+}
+
+/* Classroom projection shortcuts */
+.myDesk .deskCard .classPresent{font:700 1rem Paperlogy;gap:7px;min-height:43px;margin-top:5px;width:100%}
+.myDesk .deskCard .classPresent svg,.roomButtons svg{flex:none}
+.tiles .presentOne{font:600 .94rem Paperlogy;color:#433322;display:inline-flex;align-items:center;justify-content:center;gap:5px;padding:8px 12px;border-radius:20px;background:#ffedab;margin-top:7px;white-space:nowrap}
+.tiles .presentOne:hover,.tiles .presentOne:focus-visible{background:var(--yellow);box-shadow:inset 0 0 0 1.5px var(--ink)}
+dialog.wide:has(.submitted){height:91svh;scrollbar-gutter:stable}
+.dialogContent .startHere{margin:14px auto;display:flex;width:fit-content;font:600 1rem Paperlogy}
+.stage .stageWaiting{max-width:580px;word-break:keep-all;gap:20px;margin:auto}
+.stage .stageWaiting h2{font:800 clamp(1.5rem,3.6vw,2.25rem)/1.28 Paperlogy}
+.stage .stageWaiting p{font:500 1.05rem/1.6 Paperlogy}
+@media(max-width:520px){.tiles .presentOne{font-size:.82rem;gap:4px;padding:8px}.roomButtons .btn.small{min-width:0}}

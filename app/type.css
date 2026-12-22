@@ -1,0 +1,45 @@
+/* Korean typefaces. Local webfont assets for classrooms and offline canvas rendering. */
+@font-face{font-family:Paperlogy;src:url('/fonts/Paperlogy-4Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:Paperlogy;src:url('/fonts/Paperlogy-5Medium.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:Paperlogy;src:url('/fonts/Paperlogy-6SemiBold.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:Paperlogy;src:url('/fonts/Paperlogy-7Bold.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:Paperlogy;src:url('/fonts/Paperlogy-8ExtraBold.woff2') format('woff2');font-weight:800;font-style:normal;font-display:swap}
+@font-face{font-family:"Ownglyph Corncorn";src:url('/fonts/Ownglyph_corncorn-Rg.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+:root{--display:"Outfit",var(--cute);--pen:var(--hand);font-family:var(--cute);font-weight:500}
+h1,h2,h3,h4{font-weight:700;line-height:1.36}
+h2{font-weight:800;letter-spacing:-.035em}
+.guide,.btn,.tabs button,.field,.middle,.simple,.stepCount,.slot span,.frames button,.studentName,.subtabs button,.paperLine,.kTag,.singleSample,.printingStage p,.skip,.schoolName,.sceneMemo summary,.sceneMemo b,.methodLink,.memoLabel,.practiceHead,.practiceHead span,.showFilmBtn,.showTop button,.sampleDream{font-weight:600}
+.btn.primary,.qHead h3,.option h3,.homeActions .btn,.practiceHead,.fourSamples.viewing figcaption,.showFilmBtn,.sampleDream{font-weight:700}
+.practiceHead,.memoLabel,.sceneMemo summary,.sampleDream{line-height:1.38}
+.page .dialogue .speech,.handwriting,.handwriting.answerExample,.handExample input::placeholder,.storyText p{-webkit-text-stroke:0}
+.page .dialogue .speech{font-family:var(--hand);line-height:1.35}
+.handwriting.answerExample,.handExample input::placeholder{font-size:1.02rem;color:#707070;line-height:1.32}
+.revealHint.handwriting{font-size:1.17rem}
+.storyText p{font-size:1.4rem;line-height:1.34}
+.filmShow .storyText p{font-family:var(--cute)}
+.sampleDream{font-size:1.06rem}
+.fourSamples.viewing figcaption{font-size:.96rem;letter-spacing:-.016em;line-height:1.43}
+.methods p,.prepLater,.shootPanel p,.sceneMemo li,.storyText p,.sampleDream,.notes strong,.slot span,.guideLine,.paperLine span,.tip p,.localNote,.qHead h3,.field,.hint,.prep h2,.shootPanel h3,.page h2,.dialogContent h2{word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance}
+@media(max-width:700px){
+ .handwriting.answerExample,.handExample input::placeholder{font-size:1.01rem}
+ .revealHint.handwriting{font-size:1.06rem}
+ .fourSamples.viewing figcaption{font-size:.9rem}
+ .practiceHead{font-size:.94rem}
+ .storyText p{font-size:1.3rem}
+ .showFilmBtn,.toolbar .simple,.inside .toolbar .sendFilm{letter-spacing:-.03em}
+ .finishSide .downloads .btn{font-size:.94rem;gap:4px}
+}
+@media(max-width:415px){
+ .finishSide .downloads .btn svg,.shootActions .btn svg,.prepActions .btn svg{display:none}
+ .practiceHead svg{display:none}
+ .slot span{font-size:.87rem}
+ .memoLabel{font-size:.91rem}
+ .page .bottom .row .btn.small{padding-inline:8px;font-size:.93rem}
+ .page .bottom .simple{font-size:.9rem;gap:3px}
+ .page .bottom{gap:6px}
+}
+
+/* Only requested during WISH NOTE export. */
+@font-face{font-family:'Note Serif';src:url('/fonts/note/Lora_400Regular.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Note Serif';src:url('/fonts/note/Lora_400Regular_Italic.ttf') format('truetype');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'Note Display';src:url('/fonts/note/cormorant/CormorantGaramond_700Bold.ttf') format('truetype');font-weight:700;font-style:normal;font-display:swap}

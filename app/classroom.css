@@ -1,0 +1,57 @@
+.classFields{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:13px}
+.countTip{font-size:.88rem;line-height:1.46;color:#395570;margin-top:-4px;word-break:keep-all}
+.roomMeta,.joinHelp,.rosterTitle{word-break:keep-all;text-wrap:pretty}
+.field .seatEntry{color:var(--ink);font:700 1.7rem/1.1 Paperlogy,sans-serif;text-align:center;letter-spacing:.14em;padding:15px 8px;border-color:#93b7d3;background:#f4fbff;font-variant-numeric:tabular-nums}
+.seatEntry::placeholder{color:#7891a6}
+.seatWelcome{background:#ecf6ed;border-radius:14px;padding:15px;display:flex;align-items:center;gap:12px}
+.seatWelcome strong{background:#bce1c6;border:1.5px solid var(--ink);border-radius:10px;padding:5px 10px}
+.btn.seatManager{background:var(--mint)}
+.rosterStats{font-size:.96rem;line-height:1.6;color:#655249;margin:18px 0 8px}
+.roll strong{overflow-wrap:anywhere;min-width:40px}
+.roll .sentStatus,.roll .activeStatus,.roll .idleStatus{font-size:.86rem;letter-spacing:-.02em;border-radius:20px;padding:4px 10px;font-weight:600}
+.sentStatus{background:#d4eddb;color:#215c36}.activeStatus{background:#dfeefc;color:#28527e}.idleStatus{background:#efebe2;color:#63564f}
+.roster h2{font-size:clamp(1.45rem,3vw,1.92rem)}
+.rosterTitle{margin-top:5px;color:#686054}
+.privateInfo{display:flex;align-items:flex-start;gap:14px;border-radius:14px;background:#fff1bd;margin-top:16px;padding:15px;line-height:1.5}
+.privateInfo>svg{flex:none}.privateInfo p{margin-top:3px;font-size:.92rem;line-height:1.55}
+.rosterTop,.seatSearch,.moreSeats{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:16px 0 12px;flex-wrap:wrap}
+.rosterTop span{font-weight:700;letter-spacing:-.02em}
+.seatSearch input,.moreSeats input{background:white;border:1.5px solid #ae9d8e;font-size:.96rem;min-width:0}
+.seatSearch input{width:min(310px,63%);padding:10px 11px}
+.seatSearch .simple{font-size:.94rem}
+.seatRows{max-height:35svh;overflow:auto;border-radius:12px;border:1.5px solid #cebcab;background:#fffefa;overscroll-behavior:contain}
+.seatRow{display:grid;grid-template-columns:minmax(0,1fr) 144px 76px 73px;align-items:center;gap:13px;padding:10px 17px}
+.seatRow+.seatRow{border-top:1px dashed #cabdad}
+.seatName{display:grid;gap:4px}
+.seatName b{font-size:1rem;overflow-wrap:anywhere}
+.seatName span{font-size:.88rem;color:#78685b}
+.seatRows .hint{padding:20px}
+.passcode{font:700 1.08rem Paperlogy,sans-serif;background:#ebf5fd;border:1px solid #b4cee4;border-radius:11px;color:#234969;min-height:40px;letter-spacing:.035em;font-variant-numeric:tabular-nums;user-select:text}
+.passcode:disabled{opacity:1}
+.seatCopy,.seatNew{gap:5px;min-height:39px;font-size:.94rem;font-weight:600}
+.seatCopy:hover,.seatNew:hover{text-decoration:underline}
+.seatNew{color:#774226}.seatCopy{color:#325674}
+.addSeats{margin:15px 0}
+.moreSeats label{display:flex;align-items:center;gap:8px}
+.moreSeats input{width:68px;padding:8px 6px;text-align:center}
+.seatAlert{font-size:.94rem;background:#ddf1df;padding:10px 13px;border-radius:10px;margin:0 0 14px}
+.reissue{margin-top:22px;background:#fff1c9;border-radius:17px;padding:20px;display:grid;gap:12px}
+.reissue .navButtons{margin-top:6px;flex-wrap:wrap}
+.roster .btn.full{margin-top:8px}
+.roomCard .btn,.roster .btn{word-break:keep-all}
+@media(max-width:600px){
+ .dialogContent:has(.roster){padding:23px 14px}
+ .rosterTop .btn{width:100%}
+ .privateInfo{font-size:.91rem;padding:12px;gap:8px}
+ .privateInfo p{font-size:.88rem}
+ .privateInfo svg{width:18px}
+ .seatSearch input{padding:10px 7px;font-size:.89rem}
+ .seatRow{grid-template-columns:minmax(0,1fr) 107px 30px 49px;gap:4px;padding:9px 6px}
+ .passcode{font-size:.94rem;gap:4px;min-height:37px;letter-spacing:0}
+ .seatCopy span,.seatNew svg{display:none}
+ .seatNew,.seatName b{font-size:.86rem}
+ .seatName span{font-size:.78rem}
+ .roll .simple{font-size:.82rem;gap:2px}
+ .roll .simple svg{display:none}
+ .tTitle{align-items:flex-start;flex-wrap:wrap}
+}

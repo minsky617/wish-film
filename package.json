@@ -1,0 +1,39 @@
+{
+  "name": "wish-film",
+  "version": "23.1.0",
+  "private": true,
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "local": "node tools/local/start.mjs",
+    "key": "node tools/key.mjs",
+    "test": "node tests/classroom.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "16.3.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "@fontsource-variable/noto-sans-kr": "5.3.2",
+    "@fontsource/lilita-one": "5.3.1",
+    "@fontsource/outfit": "5.3.1",
+    "@fontsource/pinyon-script": "5.3.1",
+    "fflate": "0.8.4",
+    "lucide-react": "1.31.0",
+    "pdf-lib": "1.17.1",
+    "qrcode.react": "4.2.0",
+    "pg": "8.23.1",
+    "@vercel/functions": "4.0.7"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.19",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "typescript": "5.9.3",
+    "@types/pg": "8.23.1"
+  }
+}

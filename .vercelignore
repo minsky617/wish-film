@@ -1,0 +1,10 @@
+tools/local/
+.wish-local/
+tests/
+.env*
+*.log
+*.md
+node_modules/
+.next/
+.git/
+.vercel/
